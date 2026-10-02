@@ -520,7 +520,7 @@ class JobSession:
                 {
                     "threadId": self.thread,
                     "input": [{"type": "text", "text": text}],
-                    "model": self.job.get("model") or "gpt-5.6-sol",
+                    "model": self.job.get("model") or "gpt-6.1-sol",
                     "effort": self.job.get("effort") or "medium",
                     "sandboxPolicy": sb,
                 },

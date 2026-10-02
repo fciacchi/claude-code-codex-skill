@@ -1667,7 +1667,7 @@ def build_parser():
                          "'grok' (`grok`/Grok Build; default model grok-4.7, "
                          "--effort low/medium/high/xhigh, real enforced sandbox)")
     s.add_argument("--model", default=None,
-                    help="model id; defaults per engine (codex: gpt-5.6-sol, "
+                    help="model id; defaults per engine (codex: gpt-6.1-sol, "
                          "cursor: grok-4.7 with the level from --effort, "
                          "opencode: opencode/muse-spark-1.3-contributor-free, "
                          "omp: opencode-go/deepseek-v4.1-flash, the only model it supports, "

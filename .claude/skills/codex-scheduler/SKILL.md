@@ -591,7 +591,8 @@ subprocess streaming newline-delimited JSON events, like Cursor, OpenCode and OM
   calls at every level, 2026-09-04). Scale to the job like the base skill's recipes: `low` for
   quick lookups, `high`/`xhigh` for real analysis, `max`/`ultra` for the hardest code tasks —
   `ultra` additionally triggers Codex's own automatic task delegation.
-- **model**: defaults to `gpt-5.6-sol`. GPT-6 is now out as a full sibling generation to 5.6, not
+- **model**: defaults to `gpt-6.1-sol` (verified 2026-09-29: in Codex's model list with `low`–`ultra`
+  effort levels, and a live `codex exec` call returned). GPT-6 is now out as a full sibling generation to 5.6, not
   a replacement — `gpt-6-astra` (most capable, `ultra` up to automatic task delegation),
   `gpt-6-sol` and `gpt-6-luna` (verified reachable 2026-09-22: both accept the model id and run —
   confirmed by hitting a usage-limit error rather than an unknown-model one; a live low-effort
